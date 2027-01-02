@@ -31,7 +31,7 @@
   <img align="center" alt="MongoDb" height="60" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-plain-wordmark.svg"> 
   <img align="center" alt="Python" height="60" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> 
   <img align="center" alt="Npm" height="60" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original.svg"> 
-  <img align="center" alt="Netlify" height="60" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original-wordmark.svg"> 
+  <img align="center" alt="Netlify" height="60" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"> 
  </p>
   
  
